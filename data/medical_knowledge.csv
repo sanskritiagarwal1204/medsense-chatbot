@@ -1,0 +1,7 @@
+id,topic,text,source,url,updated
+1,disclaimer,"This chatbot provides general information and is not a substitute for professional medical advice, diagnosis, or treatment.",General safety notice,,
+2,red_flags,"Seek urgent care for chest pain, severe shortness of breath, fainting, confusion, new weakness on one side, uncontrolled bleeding, severe headache, neck stiffness with fever, or rapidly worsening symptoms.",General triage guidance,,
+3,sore_throat,"Sore throat is often viral; supportive care helps. Severe pain, high fever, pus on tonsils, or trouble swallowing requires evaluation.",ENT,,
+4,headache,"Most headaches are benign. Red flags: ‘worst headache,’ sudden thunderclap onset, neurologic deficits, fever with stiff neck, or head injury.",Neurology basics,,
+5,dehydration,"Thirst, dark urine, dizziness; hydrate with small frequent sips or oral rehydration. Confusion, fainting, or no urine for 8+ hours → care.",General hydration,,
+6,heartburn,Heartburn/acid reflux can follow spicy or acidic meals; smaller portions and avoiding late eating may help; see care for swallowing issues or persistent symptoms.,GI basics,,

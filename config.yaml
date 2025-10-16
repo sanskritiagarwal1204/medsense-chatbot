@@ -1,0 +1,7 @@
+retriever:
+  algo: tfidf      # tfidf | bm25 | sbert
+  top_k: 4
+  sbert_model: all-MiniLM-L6-v2
+triage:
+  severity_threshold_primary: 4
+  severity_threshold_urgent: 8
